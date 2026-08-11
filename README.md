@@ -10,11 +10,15 @@
 
 ## English
 
-The Bento Lunch Ordering System is a custom WordPress application developed to simplify the daily lunch ordering process for employees. Employees can log in, submit or update lunch orders before the daily cutoff time, and receive confirmation of their submission. Administrators can monitor daily orders, review monthly reports, and export order data as CSV files.
+The Bento Lunch Ordering System is a custom WordPress application developed to simplify the daily lunch ordering process for employees. Employees can log in, submit or update lunch orders before the daily cutoff time, and receive confirmation of their submission. Administrators can monitor daily orders, review monthly reports, and export order data as CSV files. 
+
+This project was designed as part of an internship with Yamanashi Jyutaku Kogyo, a manufacturing company that specializes in housing panels. The goal of this project is to digitize their internal bento ordering system.
 
 ## 日本語
 
 お弁当注文システムは、社員のお弁当注文業務を効率化するために開発されたWordPress用のカスタムシステムです。社員はログイン後、お弁当を注文し、締切時間までは注文内容を変更できます。管理者は当日の注文一覧や月間レポートを確認し、CSV形式で注文データを出力できます。
+
+このプロジェクトは山梨住宅工業株式会社という住宅パネル専門の製造会社でのインターンシップの一部として作りました。このプロジェクトの目的は山梨住宅工業の弁当発注システムのデジタル化です。
 
 ---
 
