@@ -1,0 +1,418 @@
+body{
+
+font-family:Arial,Helvetica,sans-serif;
+
+background:#f5f5f5;
+
+margin:0;
+
+}
+
+.container{
+
+width:90%;
+
+max-width:1000px;
+
+margin:auto;
+
+}
+
+header{
+
+background:#2c3e50;
+
+color:white;
+
+padding:20px;
+
+}
+
+header h1{
+
+margin:0;
+
+}
+
+main{
+
+background:white;
+
+padding:30px;
+
+margin-top:30px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px rgba(0,0,0,.1);
+
+}
+
+footer{
+
+text-align:center;
+
+padding:20px;
+
+margin-top:40px;
+
+background:#2c3e50;
+
+color:white;
+
+}
+
+button{
+
+background:#0073aa;
+
+color:white;
+
+border:none;
+
+padding:12px 20px;
+
+border-radius:5px;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:#005177;
+
+}
+
+input,
+select,
+textarea{
+
+width:100%;
+
+padding:10px;
+
+margin-bottom:15px;
+
+box-sizing:border-box;
+
+}
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+}
+
+th,
+td{
+
+padding:12px;
+
+border:1px solid #ddd;
+
+}
+
+th{
+
+background:#0073aa;
+
+color:white;
+
+}
+
+.login-container{
+
+    max-width:400px;
+
+    margin:60px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+
+}
+
+.login-container h2{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
+
+.login-container p{
+
+    text-align:center;
+
+    color:#666;
+
+}
+
+.order-container{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.month-nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:20px 0;
+}
+
+.calendar-grid{
+    display:grid;
+    grid-template-columns:repeat(7, minmax(0, 1fr));
+    gap:8px;
+    margin:20px 0;
+}
+
+.calendar-weekday{
+    font-weight:bold;
+    text-align:center;
+    padding:6px 0;
+    color:#2c3e50;
+}
+
+.calendar-cell{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+    min-height:90px;
+    padding:8px;
+    border:1px solid #d9e2ec;
+    border-radius:8px;
+    background:#ffffff;
+    color:#2c3e50;
+    text-decoration:none;
+    box-sizing:border-box;
+}
+
+.calendar-cell:hover{
+    background:#f4f8fc;
+    text-decoration:none;
+}
+
+.calendar-cell.selected{
+    border-color:#0073aa;
+    background:#eaf6ff;
+    box-shadow:0 0 0 2px rgba(0, 115, 170, 0.2);
+}
+
+.calendar-cell.empty{
+    border-style:dashed;
+    background:#f7f7f7;
+}
+
+.calendar-status,
+.calendar-order{
+    font-size:12px;
+    line-height:1.3;
+}
+
+.month-date-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.month-date-table th,
+.month-date-table td{
+    border:1px solid #d9e2ec;
+    padding:10px;
+    text-align:left;
+    vertical-align:top;
+}
+
+.month-date-table th{
+    background:#f2f6fa;
+}
+
+.month-date-table a{
+    color:#0073aa;
+    text-decoration:none;
+}
+
+.month-date-table a:hover{
+    text-decoration:underline;
+}
+
+table.month-date-table td.order-cell.order-red {
+    background:#ffe5e5 !important;
+}
+
+table.month-date-table td.order-cell.order-blue {
+    background:#e5f0ff !important;
+}
+
+.menu-item{
+
+    display:block;
+
+    padding:12px;
+
+    margin-bottom:10px;
+
+    background:#f7f7f7;
+
+    border:1px solid #ddd;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+.menu-item:hover{
+
+    background:#eef6ff;
+
+}
+
+textarea{
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+.menu-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:18px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    margin-bottom:15px;
+
+    transition:.2s;
+
+    cursor:pointer;
+
+}
+
+.menu-card:hover{
+
+    background:#f3f9ff;
+
+}
+
+.menu-card input{
+
+    width:auto;
+
+}
+
+.error-box{
+
+    background:#ffe5e5;
+
+    color:#900;
+
+    padding:15px;
+
+    margin-bottom:20px;
+
+    border-radius:6px;
+
+    border:1px solid #cc0000;
+
+}
+
+.dashboard-container{
+
+    max-width:1100px;
+
+    margin:auto;
+
+}
+
+.order-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.order-table th{
+
+    background:#003366;
+
+    color:white;
+
+    padding:12px;
+
+}
+
+.order-table td{
+
+    padding:12px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+.order-table tr:nth-child(even){
+
+    background:#f8f8f8;
+
+}
+
+.site-header{
+
+    background:#003366;
+
+    color:white;
+
+    padding:20px;
+
+}
+
+.site-header h1{
+
+    margin:0;
+
+}
+
+.site-header nav{
+
+    margin-top:15px;
+
+}
+
+.site-header a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-right:20px;
+
+    font-weight:bold;
+
+}
+
+.site-header a:hover{
+
+    text-decoration:underline;
+
+}
